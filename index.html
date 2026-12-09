@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uz"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#081b38"><title>Qorbobo sovg'asi</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="snow" aria-hidden="true"></div>
+<header><div class="brand"><span class="brand-icon">🎄</span><div><b>Qorbobo sovg'asi</b><small id="welcome">Yangi yil mo'jizasi</small></div></div><button class="avatar" id="profile">🎅</button></header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">✨ 2027 YANGI YIL</span><h1 id="treeTitle">Mening sehrli archam</h1><p>Do'stlaringizni taklif qiling, archangizni bezang va sirli maktublarni kuting.</p></div>
+  <div class="tree-wrap"><div class="star">⭐</div><div class="tree"><i>🔴</i><i>🟡</i><i>🔵</i><i>🎁</i><i>❄️</i><i>🔴</i><i>🟡</i><i>🔔</i><i>🔵</i><i>🎀</i><i>🟣</i><i>🍬</i></div><div class="trunk"></div></div>
+  <div class="tree-actions"><button class="primary" id="decorate">✨ Archani bezash</button><button class="ghost" id="rename">✏️ Nomini o'zgartirish</button></div>
+</section>
+<section class="stats"><div><b id="points">0</b><small>Ballar</small></div><div><b id="letterCount">0</b><small>Maktublar</small></div><div><b id="inviteCount">0</b><small>Takliflar</small></div></section>
+<h2>🎁 Bayram imkoniyatlari</h2>
+<div class="tiles">
+<button class="tile" data-page="quiz"><span>🧠</span><b>Do'stlar testi</b><small>Kim sizni yaxshi biladi?</small></button>
+<button class="tile" data-page="letters"><span>💌</span><b>Yashirin maktublar</b><small>Sirli tilaklar</small></button>
+<button class="tile" data-page="santa"><span>🎅</span><b>Maxfiy Qorbobo</b><small>Sovg'a almashish</small></button>
+<button class="tile" data-page="invite"><span>🚀</span><b>Do'stlarni taklif qilish</b><small>Birga bayram qiling</small></button>
+</div>
+<section class="share-card"><div><b>Archangizni do'stlaringizga yuboring!</b><p>Do'stlaringiz ham sizga bezak va maktub qoldirsin.</p></div><button id="share">Ulashish ↗</button></section>
+</main>
+<nav><button class="active" data-page="home">🏠<small>Bosh sahifa</small></button><button data-page="quiz">🧠<small>Test</small></button><button data-page="letters">💌<small>Maktub</small></button><button data-page="santa">🎁<small>Sovg'a</small></button></nav>
+<div class="modal hidden" id="modal"><div class="sheet"><button class="close" id="close">✕</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script></body></html>
